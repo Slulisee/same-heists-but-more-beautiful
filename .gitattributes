@@ -1,0 +1,5 @@
+* text=auto eol=lf
+installer/** -text
+docs/downloads/** -text
+*.ttf binary
+*.png binary

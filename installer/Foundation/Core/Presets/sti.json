@@ -1,0 +1,7 @@
+{
+  "interaction": true,
+  "min_timer_duration": 3,
+  "interact_interrupt_key": 1,
+  "equipment": false,
+  "mask": false
+}

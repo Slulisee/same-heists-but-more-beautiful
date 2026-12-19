@@ -1,0 +1,7 @@
+{
+  "lobby_size": 6,
+  "allow_more_bots": false,
+  "num_bots": 3,
+  "auto_stop_all_bots": true,
+  "debug_logging": true
+}

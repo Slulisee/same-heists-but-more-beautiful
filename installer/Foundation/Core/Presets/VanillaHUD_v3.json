@@ -1,0 +1,72 @@
+{
+  "CustomHUD": {
+    "ENABLED": false,
+    "VanillaCustom": false,
+    "WolfENABLED": false,
+    "HUDTYPE": 1
+  },
+  "EnemyHealthbar": {
+    "ENABLED": false,
+    "ENABLED_ALT": false
+  },
+  "DamagePopupNew": {
+    "SHOW_DAMAGE_POPUP_ALT": false,
+    "DISPLAY_MODE": 1
+  },
+  "AssaultBanner": {
+    "USE_CENTER_ASSAULT": false,
+    "USE_ADV_ASSAULT": false,
+    "WAVE_COUNTER": false
+  },
+  "HUDList": {
+    "RIGHT_LIST": {
+      "show_enemies": false,
+      "show_turrets": false,
+      "show_civilians": false,
+      "show_hostages": false,
+      "show_minion_count": false,
+      "show_cam_count": false,
+      "show_loot": false,
+      "show_special_pickups": false
+    },
+    "LEFT_LIST": {
+      "show_timers": false
+    }
+  },
+  "HUDSuspicion": {
+    "SHOW_PACIFIED_CIVILIANS": false,
+    "REMOVE_ANSWERED_PAGER_CONTOUR": false
+  },
+  "INTERACTION": {
+    "LOCK_MODE": 1,
+    "SUPRESS_NADES_STEALTH": false,
+    "HOLD2PICK": false,
+    "HIDEINTERACTIONINSTRUCTIONS": false,
+    "SHOW_RELOAD": false,
+    "SHOW_MELEE": false,
+    "SHOW_TIME_REMAINING": false,
+    "SHOW_CIRCLE": true
+  },
+  "GADGETS": {
+    "LASER_AUTO_ON": false,
+    "DISABLE_OVERRIDES_TWEAKS": true
+  },
+  "EQUIPMENT": {
+    "SENTRY_AUTO_AP": false,
+    "ECM_FEEDBACK_STEALTH_DISABLED": false,
+    "SHAPED_CHARGE_STEALTH_DISABLED": false,
+    "KEYCARD_DOORS_DISABLED": false,
+    "ENABLE_BURSTMODE": false,
+    "REPLACE_JOKER": false
+  },
+  "INVENTORY": {
+    "FastNETENABLED": false,
+    "SHOW_EMPTY_LOBBY2": false,
+    "SHOW_SILENT_WEAPONS": false
+  },
+  "SkipIt": {
+    "AUTOPICK_CARD": false,
+    "NO_SLOWMOTION": false,
+    "SKIP_BLACKSCREEN": false
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "button_name": "2",
+    "is_mouse_button": true,
+    "action_data": {
+      "action_type": "quick_ping",
+      "sub_type": ""
+    }
+  },
+  {
+    "button_name": "z",
+    "is_mouse_button": false,
+    "action_data": {
+      "action_type": "radial",
+      "sub_type": "crewplus"
+    }
+  },
+  {
+    "button_name": "x",
+    "is_mouse_button": false,
+    "action_data": {
+      "action_type": "radial",
+      "sub_type": "waypoints"
+    }
+  },
+  {
+    "button_name": "j",
+    "is_mouse_button": false,
+    "action_data": {
+      "action_type": "waypoints_clear_own",
+      "sub_type": ""
+    }
+  }
+]

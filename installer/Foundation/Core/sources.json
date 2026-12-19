@@ -1,0 +1,92 @@
+[
+  {
+    "key": "loader",
+    "title": "SuperBLT x64",
+    "version": "4.0.6-beta",
+    "page": "https://modworkshop.net/mod/58342",
+    "author": "ZNix",
+    "url": "https://github.com/diesel-modding/PAYDAY2-SuperBLT/releases/download/4.0.6-beta/SuperBLT-4.0.6-beta.zip",
+    "sha256": "59fe3e4477e8073d749506a5a329e2ee20644fd898211c9d472e1d30c9bf4b5d",
+    "size": 8075424
+  },
+  {
+    "key": "58345",
+    "title": "SuperBLT Base",
+    "version": "1.5.3",
+    "page": "https://modworkshop.net/mod/58345",
+    "author": "ZNix",
+    "url": "https://storage.modworkshop.net/mods/files/58345_3972_7FrQ5LhDQZ5En4gII0PQEz22AfopZsR0MZmkkM88.zip?filename=PAYDAY2-SuperBLT-Lua.zip",
+    "sha256": "203f60e6b9e9877e2ed613c2dd6c0b9c6ee60577452b51188c1d02821097a9e8",
+    "size": 164372
+  },
+  {
+    "key": "14924",
+    "title": "BeardLib",
+    "version": "5.1.3",
+    "page": "https://modworkshop.net/mod/14924",
+    "author": "Simon",
+    "url": "https://storage.modworkshop.net/mods/files/14924_11_ZyUXrzAmenoVOnTq5alMXTSdvYPkGiclQ6V3AAEE.zip?filename=BeardLib.zip",
+    "sha256": "b4ecf29b4073c46b956c6937a2d012c61d7320c9409f5d2043c2ba6c8f0ac92a",
+    "size": 322471
+  },
+  {
+    "key": "23732",
+    "title": "The Fixes",
+    "version": "33.2",
+    "page": "https://modworkshop.net/mod/23732",
+    "author": "Dom",
+    "url": "https://storage.modworkshop.net/mods/files/23732_52338_HETTLsAMFRWEhkADMccL6hjye41dR1aH8QNCh5WI.zip?filename=TheFixes.zip",
+    "sha256": "3ef0f324cf514a3477c10449207aeec605f0eafb3b4bebaba1474aa5079907d1",
+    "size": 63851
+  },
+  {
+    "key": "22712",
+    "title": "Better Assault Indicator",
+    "version": "r179",
+    "page": "https://modworkshop.net/mod/22712",
+    "author": "Dom",
+    "url": "https://storage.modworkshop.net/mods/files/22712_52338_o8qEQqen3aPHm6FL4uzXTq9wY9OCeyF8haR2mgqy.zip?filename=BAI.zip",
+    "sha256": "76b45775fbfaede30a65f080784ab42465ec4d668aeb7098f333a95da7bf7c15",
+    "size": 233514
+  },
+  {
+    "key": "27711",
+    "title": "Unique Loot 2",
+    "version": "2.0",
+    "page": "https://modworkshop.net/mod/27711",
+    "author": "Wednesday",
+    "url": "https://storage.modworkshop.net/mods/files/27711_71794_6x56dN298T0g3HI87HTZBqLx8wQb8D49f0nztA4H.zip?filename=Unique%20Loot%202.zip",
+    "sha256": "f3fd088a741fbd2541c76035554fbd98eca2609da9266726aec7d2cf50f472d7",
+    "size": 80917562
+  },
+  {
+    "key": "37161",
+    "title": "Visual Fixes & Tweaks",
+    "version": "1.7.8.4",
+    "page": "https://modworkshop.net/mod/37161",
+    "author": "Dorpenka",
+    "url": "https://storage.modworkshop.net/mods/files/37161_38327_QKBpe5MzVBp6yMlSKm5eqM7dDbIt2xtIiNX7K28H.zip?filename=Visual%20Fixes%20%20Tweaks.zip",
+    "sha256": "a7b69430c49f149b9959a4d5294129fa82cfa33f7861c518e89a9373ef3c2109",
+    "size": 269515462
+  },
+  {
+    "key": "vhpin",
+    "title": "VanillaHUD Plus",
+    "version": "3.4.19",
+    "page": "https://modworkshop.net/mod/25629",
+    "author": "test1",
+    "url": "https://gitlab.com/steam-test1/alternative-updates/-/raw/1614dc14380f6d0f2effbc931ca51e4ebbfc4d7c/update/vanhudplus.zip",
+    "sha256": "4a24e8e00ae629e93e23bb07f2e90c2b51c306f1f4491d7f1f744441de14e2d1",
+    "size": 1612050
+  },
+  {
+    "key": "59216",
+    "title": "BigLobby 3",
+    "version": "1.0.2-experimental",
+    "page": "https://modworkshop.net/mod/59216",
+    "author": "nadal_nuclear",
+    "url": "https://storage.modworkshop.net/mods/files/59216_231646_7dCkrRNTQtQxd6VvRNduaLsnnxUlFLfFWdCVZsmY.zip?filename=Biglobby-3-1.zip",
+    "sha256": "94f63f99adbd32d0dafba498f36ea38d6973382827130924104b02cb6c307d91",
+    "size": 51952
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "waypoints_ping_sound_volume": 0.32,
+  "waypoints_acknowledge_sound_volume": 0.24,
+  "waypoints_unacknowledge_sound_volume": 0.18
+}

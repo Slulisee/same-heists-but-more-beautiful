@@ -1,0 +1,143 @@
+CREWPLUS   /   PAYDAY 2 VANILLA+   /   ENHANCED 2.0
+Windows PC   |   Steam x64   |   Update 250   |   19 December 2026
+
+QUICK START
+
+    On CrewPlus 1.0 already? Close the game, extract this version to a
+    separate folder and run "1 - Install.cmd" once. Keep the 1.0 folder.
+    The upgrade downloads about 2 MiB and retains your current profile.
+    A first-time install includes the base pack too. Steam x64 only.
+
+PLAY TOGETHER
+
+1   Each player extracts the entire ZIP into a folder outside the game.
+    Keep the folder. It contains both launchers and the restore tool.
+
+2   Start Steam and close PAYDAY 2. Run "1 - Install.cmd" once.
+    It finds the Steam library and checks 15 downloads from the authors.
+    Allow about 347 MiB of Internet traffic and 1.5 GiB of free space.
+    Wait for PASS. Existing manual mod folders are parked during installation.
+    For the closest match, disable other in-game ModWorkshop add-ons first.
+
+3   Everyone, including the host, runs "2 - Play BigLobby.cmd".
+    This launch adds -steamMM. Look for SteamMM at the bottom left of the
+    main menu. Do not select Safe Mode for a modded session.
+
+4   The host chooses Play Online, opens a friends-only contract and invites
+    the crew through Steam. Check that everyone can see all players before
+    pressing Ready. Try a short heist together first.
+
+    Six slots include the host. The game still allows at most three AI
+    teammates. For a different size, each player can open Options >
+    Mod Options > BigLobby Options > Set max lobby size. Match the size
+    across the crew, then restart using the BigLobby launcher.
+    The mod author reports testing up to eight people. This release is
+    experimental. A live five- or six-person heist was not tested here.
+    BigLobby suspends achievement progress in lobbies set above four,
+    even if fewer people join. Steam matchmaking excludes Epic players.
+
+STANDARD CO-OP AND SOLO
+
+    Close the game and run "3 - Play Standard.cmd". This switches BigLobby
+    off, activates VanillaHUD Plus and uses normal Steam launch settings.
+    Use this for regular four-player matchmaking and achievement runs.
+    Remove any manually added -steamMM option from Steam if you want
+    normal cross-store matchmaking. CrewPlus changes no Steam preferences.
+
+    The last profile stays selected when you quit. Use the launchers each
+    time. Steam's regular Play button alone does not add -steamMM.
+
+YOUR CONTROLS    /    MOUSE AND KEYBOARD
+
+    Middle mouse      Tap to ping. Aim at a crew ping to acknowledge it.
+    Hold Z            Choose a crew call, then release to send.
+    Hold X            Pick a marker or a five-second countdown.
+    J                 Clear your own markers.
+    Interact          For actions lasting at least three seconds, tap once
+                      to start and again to cancel. Default key is F.
+                      Short interactions, masking and deployables work as
+                      usual. Moving away can still break an interaction.
+
+    Your eight calls cover taking a task, a jammed drill, defending,
+    needing ammo, regrouping, needing a medic bag, reviving and danger.
+    QuickChat uses the players' own language where translations exist.
+    Try an X countdown for a synchronized breach. To change the bindings,
+    use Options > Mod Options > QuickChat. Check for conflicts with custom
+    controls. Only select a Z call when you want to send it to the crew.
+
+    The small white crosshair clears when aiming down sights or interacting.
+    Amber hitmarkers indicate headshots. A kill holds the mark slightly
+    longer. Extra hit sounds, floating damage and enemy health bars are off.
+
+WHAT IS INSTALLED
+
+    Both profiles
+    The Fixes 33.2                  Base game bug and crash fixes
+    Better Assault Indicator r179   Clearer assault phases and warnings
+    Unique Loot 2 2.0               Different bags for different loot types
+    Visual Fixes & Tweaks 1.7.8.4   Model, material and animation corrections
+
+    Both profiles  /  new in 2.0
+    QuickChat 2.0.5                 Crew wheel, pings and tactical markers
+    Advanced Crosshairs 43          Quiet hip-fire and headshot feedback
+    Interaction Animations 1.1.2    First-person actions such as fixing drills
+    Interaction Indicator 3.2.7     Target dot and tenths-of-a-second timer
+    Extra Heist Info r458           Objective and drill timers, escape markers
+    Simple Toggleable Interactions 8  Tap through longer tasks, tap to cancel
+
+    BigLobby only
+    BigLobby 3 1.0.2 experimental   Six seats and expanded teammate panels
+
+    Standard only
+    VanillaHUD Plus 3.4.19          Inventory details with the
+                                    original panel layout. No auto card pick,
+                                    enemy health bars or automatic sentry AP.
+
+    Shared libraries
+    SuperBLT 4.0.6-beta x64 with base 1.5.3 and BeardLib 5.1.3.
+
+    The two HUD layouts stay separate so they do not compete for player
+    panels. No economy, XP, weapon balance or difficulty overhaul is included.
+
+CHECK AND RESTORE
+
+    Use "Check setup.cmd" to see the active mode and check key files.
+    The installer uses SHA-256 hashes and stops on a changed download.
+    If you update a mod in game, the tested files may change. Coordinate
+    updates with your crew. To reinstall this version, restore first.
+
+    "Return to CrewPlus 1.0.cmd" removes only the Enhanced additions and
+    restores the previous mod settings. It archives the current additions
+    in PAYDAY 2\CrewPlus-Enhanced-Retired-... . Keep the 1.0 installer
+    for its own Check command. Installing Enhanced again reapplies its presets.
+
+    "Restore previous setup.cmd" brings back the prior mods, mod_overrides,
+    loader, signature and signature cache. Run with the game closed.
+    The installer stores originals in PAYDAY 2\CrewPlus\Original. Keep that
+    directory intact. Restoring parks the current pack and any new manual
+    mods in PAYDAY 2\CrewPlus-Retired-... so you can recover your changes.
+    It does not roll back gameplay progress or in-game ModWorkshop choices.
+    Download cache location is %LOCALAPPDATA%\CrewPlus\cache-1.
+
+    If a launch stalls, check the most recent text log in PAYDAY 2\mods\logs.
+    If players cannot see one another, first check SteamMM on every title
+    screen, the same mod release, the same slot count and friends-only access.
+    The launcher targets Windows PowerShell 5.1. A local policy may block
+    scripts downloaded from the Internet. Review the files before running.
+
+SOURCES AND LOCAL EDITS
+
+    sources.json and additions.json list the publishers, project pages, exact download links
+    and hashes. This pack contains setup files, clean presets and guides.
+    All third-party mods remain the work of their respective authors.
+
+    The Fixes skips a Safe House Daily patch now included in Update 250.
+    VanillaHUD Plus tolerates absent weapon icons in the inventory.
+    Visual Fixes skips three callbacks to an inactive sight adjustment.
+    BigLobby checks the game's Steam matchmaking flag before warning about
+    a different network. Its network message definitions are unchanged.
+    In Standard, VanillaHUD's interaction timer, locking and drill list are
+    disabled. In BigLobby, VanillaHUD is parked outside the mods folder.
+    The new mods load the same Enhanced settings in both profiles.
+    The base install and all six new mods were checked at the main menu.
+    No live five- or six-player contract was used for testing.

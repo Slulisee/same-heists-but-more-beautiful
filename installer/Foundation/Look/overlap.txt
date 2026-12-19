@@ -1,0 +1,52 @@
+58678|Visual Fixes & Tweaks|units/pd2_dlc_tng/weapons/wpn_fps_gre_arbiter_pts/wpn_fps_gre_arbiter_b_comp.material_config
+58678|Visual Fixes & Tweaks|units/pd2_dlc_tng/weapons/wpn_fps_gre_arbiter_pts/wpn_fps_gre_arbiter_b_comp_cc.material_config
+58678|Visual Fixes & Tweaks|units/pd2_dlc_tng/weapons/wpn_fps_gre_arbiter_pts/wpn_fps_gre_arbiter_b_comp_cc_thq.material_config
+58678|Visual Fixes & Tweaks|units/pd2_dlc_tng/weapons/wpn_fps_gre_arbiter_pts/wpn_fps_gre_arbiter_b_comp_thq.material_config
+60384|Visual Fixes & Tweaks|levels/narratives/classics/red2/cube_lights/104815.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_brushedmetal_df.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_01_df.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_01_gsma.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_02_df.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_02_gsma.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_03_df.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_03_gsma.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_04_df.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_04_nm.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_marble_05_df.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/architecture/textures/red_int_trims_df.texture
+60384|Visual Fixes & Tweaks|units/pd2_dlc_red/props/red_prop_gate_thermal/red_prop_gate_thermal_df.texture
+53614|Visual Fixes & Tweaks|units/pd2_dlc_peta/architecture/pta_2/pta_stone_wall_02_nm.texture
+gun|Visual Fixes & Tweaks|units/payday2/weapons/wpn_fps_ass_ak5_pts/wpn_fps_ass_ak5_fg_fnc_df.texture
+gun|gun|units/payday2/weapons/wpn_fps_ass_amcar_pts/wpn_fps_amcar_uupg_fg_amcar.material_config
+gun|Visual Fixes & Tweaks|units/payday2/weapons/wpn_fps_ass_g36_pts/sl8_df.texture
+gun|Visual Fixes & Tweaks|units/payday2/weapons/wpn_fps_pis_b92fs_pts/wpn_fps_pis_beretta_sl_brigadier.material_config
+gun|Visual Fixes & Tweaks|units/payday2/weapons/wpn_fps_pis_b92fs_pts/wpn_fps_pis_beretta_sl_brigadier_thq.material_config
+gun|Visual Fixes & Tweaks|units/payday2/weapons/wpn_fps_upg_ak_reusable/wpn_upg_ak_fg_combo4.material_config
+gun|Visual Fixes & Tweaks|units/pd2_crimefest_2014/oct22/weapons/wpn_fps_upg_ns_pis_ipsccomp/wpn_fps_upg_ns_pis_ipsccomp.material_config
+gun|Visual Fixes & Tweaks|units/pd2_crimefest_2014/oct22/weapons/wpn_fps_upg_ns_pis_ipsccomp/wpn_fps_upg_ns_pis_ipsccomp_thq.material_config
+gun|Visual Fixes & Tweaks|units/pd2_dlc_bbq/weapons/wpn_fps_sho_aa12_pts/wpn_fps_sho_aa12_mag_drum.material_config
+gun|58560|units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/charge_df.texture
+gun|58560|units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/fg_df.texture
+gun|58560|units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/grip_df.texture
+gun|58560|units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/lower_df.texture
+gun|58560|units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/mag_df.texture
+gun|58560|units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/sights_df.texture
+gun|58560|units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/stock_df.texture
+gun|58560|units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/upper_df.texture
+gun|Visual Fixes & Tweaks|units/pd2_dlc_gage_jobs/weapons/wpn_fps_upg_barrel_extentions/wpn_fps_upg_ass_ns_jprifles.material_config
+gun|Visual Fixes & Tweaks|units/pd2_dlc_gage_jobs/weapons/wpn_fps_upg_barrel_extentions/wpn_fps_upg_ass_ns_jprifles_thq.material_config
+gun|Visual Fixes & Tweaks|units/pd2_dlc_gage_jobs/weapons/wpn_fps_upg_o_rx01/wpn_fps_upg_o_rx01_df.texture
+gun|Visual Fixes & Tweaks|units/pd2_dlc_lawp/weapons/wpn_fps_pis_maxim9_pts/wpn_fps_pis_maxim9_m_standard.material_config
+gun|Visual Fixes & Tweaks|units/pd2_dlc_mxm/weapons/wpn_upg_ak_mod_pts/wpn_fps_upg_ak_ns_zenitco_df.texture
+29100|gun|units/payday2/weapons/wpn_fps_ass_m16_pts/wpn_fps_ass_m16_s_solid_df.texture
+29100|gun|units/payday2/weapons/wpn_fps_ass_m4_pts/m4_lower_reciever_df.texture
+29100|gun|units/pd2_crimefest_2014/oct26/weapons/wpn_fps_sho_spas12_pts/barrel_df.texture
+29100|gun|units/pd2_crimefest_2014/oct26/weapons/wpn_fps_sho_spas12_pts/body_df.texture
+29100|gun|units/pd2_crimefest_2014/oct26/weapons/wpn_fps_sho_spas12_pts/grip_df.texture
+29100|gun|units/pd2_crimefest_2014/oct26/weapons/wpn_fps_sho_spas12_pts/pump_df.texture
+29100|gun|units/pd2_crimefest_2014/oct26/weapons/wpn_fps_sho_spas12_pts/solidstock_df.texture
+29100|gun|units/pd2_crimefest_2014/oct26/weapons/wpn_fps_sho_spas12_pts/stock_df.texture
+29100|gun|units/pd2_dlc_gage_lmg/weapons/wpn_fps_lmg_hk21_pts/wpn_fps_lmg_hk21_body_upper_df.texture
+29100|gun|units/pd2_dlc_gage_lmg/weapons/wpn_fps_lmg_hk21_pts/wpn_fps_lmg_hk21_fg_long_df.texture
+29100|gun|units/pd2_dlc_gage_lmg/weapons/wpn_fps_lmg_hk21_pts/wpn_fps_lmg_hk21_fg_short_df.texture
+29100|gun|units/pd2_dlc_gage_lmg/weapons/wpn_fps_lmg_hk21_pts/wpn_fps_lmg_hk21_s_standard_df.texture

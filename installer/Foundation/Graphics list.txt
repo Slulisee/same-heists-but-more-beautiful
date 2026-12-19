@@ -1,0 +1,94 @@
+﻿BLUE HOUR   /   GRAPHICS SOURCES   /   1.0
+
+These are selected parts of each artist’s release. The number in brackets
+counts installed files. The archive is checked before any file is selected.
+The game loads the selection as CrewPlus Blue Hour, Less Aliasing and ReShade.
+For gameplay sources, open Core/sources.json and Core/additions.json.
+
+DETAIL
+
+Payday Crew - Enhanced Textures (64-bit)  [55]
+    NeTheQ_  /  1.3
+    https://modworkshop.net/mod/57820
+Tactical Vests - Enhanced Textures (64-bit)  [6]
+    NeTheQ_  /  1.0
+    https://modworkshop.net/mod/58063
+HD Some Masks Textures  [15]
+    Rose "ITEM"  /  1
+    https://modworkshop.net/mod/58726
+HD Some Throwables Textures  [20]
+    Rose "ITEM"  /  1
+    https://modworkshop.net/mod/58722
+HD 5/7 AP Pistol Textures  [13]
+    Rose "ITEM"  /  1.0.1
+    https://modworkshop.net/mod/58719
+HD Little Friend 7.62 Textures  [69]
+    Rose "ITEM"  /  1.4
+    https://modworkshop.net/mod/58560
+HD Arbiter Grenade Launcher Textures  [18]
+    Rose "ITEM"  /  1
+    https://modworkshop.net/mod/58678
+HD ECM  [1]
+    I Am CrisDev  /  release 81212
+    https://modworkshop.net/mod/50386
+HD Tripmine  [1]
+    I Am CrisDev  /  release 81211
+    https://modworkshop.net/mod/50393
+HD Player Equipment Bags  [3]
+    I Am CrisDev  /  release 81215
+    https://modworkshop.net/mod/50459
+HD Medic Bag  [1]
+    I Am CrisDev  /  release 81272
+    https://modworkshop.net/mod/50477
+HD Grenade Briefcase  [1]
+    I Am CrisDev  /  release 81345
+    https://modworkshop.net/mod/50508
+HD First Aid Kit  [1]
+    I Am CrisDev  /  release 82780
+    https://modworkshop.net/mod/51064
+Weapon Texture Reworks  [818]
+    Gambyt  /  1.2
+    https://modworkshop.net/mod/36505
+Less Artifacted Weapons  [40]
+    B Dawg  /  release 90966
+    https://modworkshop.net/mod/29100
+
+LIGHTING
+
+First World Bank Reimagined  [147]
+    columbus  /  release 106989
+    https://modworkshop.net/mod/60384
+Under the Hammer Reimagined  [14]
+    columbus  /  1.0
+    https://modworkshop.net/mod/59156
+Golden Grin Casino Reimagined  [179]
+    columbus  /  1.0
+    https://modworkshop.net/mod/57953
+Scarface's Mansion Reimagined  [212]
+    columbus  /  1.1
+    https://modworkshop.net/mod/53614
+Panic Room Reimagined  [183]
+    columbus  /  1.2
+    https://modworkshop.net/mod/57426
+
+EFFECTS
+
+The Particle Massacre  [30]
+    ZLBBR  /  7.0
+    https://modworkshop.net/mod/37435
+
+ALIASING
+
+Less Aliasing  [2]
+    fugsystem  /  V1
+    https://modworkshop.net/mod/37442
+
+SHADER
+
+ReShade 64-bit, standard  [1]
+    crosire  /  6.9.0
+    https://reshade.me/
+
+CrewPlus Blue Hour.fx   /   Original four-pass screen shader
+    Adjustable grading, light diffusion, detail and edge smoothing.
+    This preset uses the standard x64 release of ReShade.
