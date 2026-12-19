@@ -4,7 +4,7 @@
 
 [**Download the installer ZIP**](https://github.com/Slulisee/same-heists-but-more-beautiful/releases/download/v1.4/SHMB-1.4.zip) · [**Installation guide & mod list**](https://slulisee.github.io/same-heists-but-more-beautiful/) · [Direct mirror](https://raw.githubusercontent.com/Slulisee/same-heists-but-more-beautiful/main/docs/downloads/SHMB-1.4.zip) · [Checksum](docs/downloads/SHMB-1.4.zip.sha256)
 
-[![Same heists but more beautiful. Windows, Steam and up to six players.](docs/assets/cover.png)](https://slulisee.github.io/same-heists-but-more-beautiful/)
+<a href="https://slulisee.github.io/same-heists-but-more-beautiful/"><img src="docs/assets/vault.gif" width="100%" alt="Heist masks in front of an open vault filled with gold. Open the installation guide."></a>
 
 Play with up to six people through BigLobby, or keep the standard four-player setup. Both profiles include a curated texture selection, midday lighting, a custom ReShade preset, QuickChat pings and clearer objective timers. Weapon balance, XP, difficulty and the economy stay as they are.
 

@@ -3,3 +3,4 @@ installer/** -text
 docs/downloads/** -text
 *.ttf binary
 *.png binary
+*.gif binary

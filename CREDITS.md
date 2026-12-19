@@ -4,7 +4,7 @@ Same heists but more beautiful is a community installer and curated configuratio
 
 The installer performs targeted local compatibility adjustments for BigLobby, VanillaHUD Plus and Visual Fixes & Tweaks. Mod authors do not endorse those changes. The two gameplay profiles use different HUD setups. The pack selects only specific assets from some graphics downloads.
 
-The site uses [Anton](https://github.com/googlefonts/AntonFont) by The Anton Project Authors under the [SIL Open Font License 1.1](docs/assets/OFL.txt). The vault illustration was created for this project. PAYDAY 2 and its trademarks belong to their respective owners.
+The site uses [Anton](https://github.com/googlefonts/AntonFont) by The Anton Project Authors under the [SIL Open Font License 1.1](docs/assets/OFL.txt). Slulisee supplied the animated vault artwork for the README and installation guide. PAYDAY 2 and its trademarks belong to their respective owners.
 
 ## Core and profiles
 

@@ -53,3 +53,31 @@ $('nav a[href="#mods"]').addEventListener('click', () => { $('#catalog').open = 
 $('a[href="#verify"]').addEventListener('click', () => { $('#verify').open = true; });
 window.addEventListener('hashchange', openSection);
 openSection();
+
+// For GIFs drawImage uses the default frame, so the still needs no second download.
+function setupVault() {
+  const art = $('.art');
+  const gif = $('.footage img');
+  const still = $('.footage canvas');
+  const button = $('#motion');
+  const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function setPaused(paused) {
+    gif.hidden = paused;
+    still.hidden = !paused;
+    button.setAttribute('aria-label', (paused ? 'Play' : 'Pause') + ' vault animation');
+    button.querySelector('svg:first-child').toggleAttribute('hidden', paused);
+    button.querySelector('svg:last-child').toggleAttribute('hidden', !paused);
+  }
+  function ready() {
+    if (!gif.naturalWidth) return;
+    still.getContext('2d').drawImage(gif, 0, 0);
+    setPaused(preference.matches);
+    art.classList.add('ready');
+    button.hidden = false;
+    button.addEventListener('click', () => setPaused(!gif.hidden));
+    preference.addEventListener('change', () => setPaused(preference.matches));
+  }
+  if (gif.complete) ready();
+  else gif.addEventListener('load', ready, {once:true});
+}
+setupVault();

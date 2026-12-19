@@ -10,13 +10,18 @@
 <meta property="og:description" content="A vanilla+ PAYDAY 2 modpack. Six-player BigLobby, clearer objectives, and a new look for familiar heists.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://slulisee.github.io/same-heists-but-more-beautiful/">
-<meta property="og:image" content="https://slulisee.github.io/same-heists-but-more-beautiful/assets/cover.png">
+<meta property="og:image" content="https://slulisee.github.io/same-heists-but-more-beautiful/assets/cover.png?v=vault">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Same heists but more beautiful. Heist masks lie by a gold-filled vault.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://slulisee.github.io/same-heists-but-more-beautiful/assets/cover.png?v=vault">
+<meta name="twitter:image:alt" content="Same heists but more beautiful. Heist masks lie by a gold-filled vault.">
 <link rel="canonical" href="https://slulisee.github.io/same-heists-but-more-beautiful/">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="preload" href="assets/Anton-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css">
-<script src="site.js" defer></script>
+<link rel="stylesheet" href="site.css?v=vault">
+<script src="site.js?v=vault" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
@@ -46,7 +51,16 @@
 <div class="details"><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#screen"/></svg> Windows · Steam x64</span><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#disk"/></svg> 8 GiB free</span></div>
 <p class="notice" role="status" id="notice"></p>
 </div>
-<div class="art" aria-hidden="true"><img src="assets/vault.svg" alt="" width="660" height="584" fetchpriority="high"><span class="tag">06 <b>/</b> CREW SLOTS</span></div>
+<div class="art">
+<div class="footage" aria-hidden="true">
+<img src="assets/vault.gif" alt="" width="640" height="360" fetchpriority="high">
+<canvas width="640" height="360" hidden></canvas>
+</div>
+<button id="motion" type="button" aria-label="Pause vault animation" hidden>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M6 3l14 9-14 9z"/></svg>
+</button>
+</div>
 </div></section>
 <section class="install" id="install"><div class="wrap">
 <div class="chapter"><h2>Get in the game</h2><a href="https://github.com/Slulisee/same-heists-but-more-beautiful/releases/tag/v1.4">Release notes <svg class="icon" aria-hidden="true" focusable="false"><use href="#arrow"/></svg></a></div>
